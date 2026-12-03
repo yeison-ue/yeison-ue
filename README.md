@@ -1,6 +1,6 @@
 <h1 align="center">Yeison Abel Rivera Meneses</h1>
 
-<p align="center"><img src="logos.gif" height="460" alt="Logos de Java, Oracle, MySQL, Kotlin, Android, HTML, CSS, C#, NetBeans y Unity girando en ASCII"><img src="info.svg" height="460" alt="Ficha de Yeison: formación, lenguajes, herramientas, proyectos y contacto"></p>
+<p align="center"><img src="info.svg" height="460" alt="Ficha de Yeison: formación, lenguajes, herramientas, proyectos y contacto"><img src="logos.gif" height="460" alt="Logos de Java, Oracle, MySQL, Kotlin, Android, HTML, CSS, C#, NetBeans y Unity girando en ASCII"></p>
 
 ## Sobre mí
 
